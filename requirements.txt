@@ -150,7 +150,7 @@ soupsieve==2.6
 spacy==3.7.5
 spacy-legacy==3.0.12
 spacy-loggers==1.0.5
-sqlparse==0.5.1
+sqlparse==0.5.4
 srsly==2.4.8
 statistics==1.0.3.5
 sympy==1.13.1
