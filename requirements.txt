@@ -132,7 +132,7 @@ readability-lxml==0.8.1
 redis==5.2.0
 referencing==0.35.1
 regex==2024.11.6
-requests==2.32.3
+requests==2.33.0
 requests-file==2.1.0
 rich==13.9.4
 rpds-py==0.21.0
