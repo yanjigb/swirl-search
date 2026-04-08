@@ -163,7 +163,7 @@ tokenizers==0.20.3
 tomlkit==0.13.2
 torch==2.5.1
 tqdm==4.67.0
-transformers==4.46.2
+transformers==5.0.0rc3
 Twisted==24.10.0
 txaio==23.1.1
 typer==0.13.0
