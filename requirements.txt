@@ -78,7 +78,7 @@ jsonschema-specifications==2024.10.1
 kombu==5.4.2
 langcodes==3.4.1
 language_data==1.2.0
-lxml==5.3.0
+lxml==6.1.0
 lxml_html_clean==0.3.1
 marisa-trie==1.2.1
 markdown-it-py==3.0.0
